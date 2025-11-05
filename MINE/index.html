@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MiniCraft - Voxel Demo (HTML/CSS/JS)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="glcanvas"></canvas>
+
+  <!-- UI -->
+  <div id="hud">
+    <div id="topbar">
+      <div id="coords">x:0 y:0 z:0</div>
+      <div id="info">FPS: 0</div>
+    </div>
+
+    <div id="hotbar">
+      <!-- 9 slots -->
+      <div class="slot selected" data-slot="1">1<br><span class="label">grama</span></div>
+      <div class="slot" data-slot="2">2<br><span class="label">terra</span></div>
+      <div class="slot" data-slot="3">3<br><span class="label">pedra</span></div>
+      <div class="slot" data-slot="4">4<br><span class="label">madeira</span></div>
+      <div class="slot" data-slot="5">5<br><span class="label">folha</span></div>
+      <div class="slot" data-slot="6">6<br><span class="label">agua</span></div>
+      <div class="slot" data-slot="7">7<br><span class="label">vazio</span></div>
+      <div class="slot" data-slot="8">8<br><span class="label">vazio</span></div>
+      <div class="slot" data-slot="9">9<br><span class="label">vazio</span></div>
+    </div>
+
+    <div id="crosshair">+</div>
+
+    <div id="help">
+      Clique para travar o mouse (pointer lock). WASD + mouse. Clique esquerdo remove. Clique direito coloca.
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
